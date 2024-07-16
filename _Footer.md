@@ -1,1 +1,0 @@
-![](https://substackcdn.com/image/fetch/w_1000,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff7de803f-cae9-4479-8f14-45a5b6d887b7_1080x1080.png)
